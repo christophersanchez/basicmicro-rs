@@ -1,0 +1,9 @@
+[package]
+name = "basicmicro-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Unofficial Rust library for Basicmicro RoboClaw and MCP motor controllers"
+license = "MIT"
+repository = "https://github.com/christophersanchez/basicmicro-rs"
+
+[dependencies]
